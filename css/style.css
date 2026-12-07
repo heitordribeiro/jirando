@@ -176,6 +176,88 @@ section {
   max-width: 70ch;
 }
 
+.outlook-section {
+  background: linear-gradient(135deg, rgba(220, 234, 255, 0.78), rgba(220, 247, 239, 0.72));
+}
+
+.migration-section {
+  background: linear-gradient(135deg, #e8f0ff, #f3f7ff);
+}
+
+.migration-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.migration-section .hero-badge {
+  margin: 0 0 0.8rem;
+}
+
+.migration-section .section-intro {
+  margin-bottom: 0.75rem;
+}
+
+.migration-source {
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.migration-source a {
+  color: var(--primary-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.migration-cta {
+  padding: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.migration-cta h3 {
+  margin: 0 0 0.65rem;
+}
+
+.migration-cta p {
+  margin: 0 0 1.2rem;
+  color: var(--text-soft);
+}
+
+.outlook-section .hero-badge {
+  margin: 0 0 0.8rem;
+}
+
+.outlook-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.outlook-cta p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.outlook-cta strong {
+  color: var(--text);
+}
+
+.outlook-note {
+  margin: 1rem 0 0;
+  color: var(--text-soft);
+  font-size: 0.82rem;
+}
+
 .hero {
   padding-top: 2.75rem;
 }
@@ -496,6 +578,13 @@ textarea {
 }
 
 @media (max-width: 760px) {
+  .migration-grid {
+    grid-template-columns: 1fr;
+  }
+  .outlook-cta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
   :root {
     --header-h: 76px;
   }
