@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Rovo AI</title>
+  <desc id="desc">Abstract Rovo inspired mark in Atlassian's blue, purple, saffron, and lime palette.</desc>
+  <defs>
+    <linearGradient id="bg" x1="12" y1="10" x2="116" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F1FF"/>
+      <stop offset="1" stop-color="#F7F1FF"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="28" y1="33" x2="83" y2="83" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#579DFF"/>
+      <stop offset="1" stop-color="#6554C0"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="51" y1="44" x2="101" y2="99" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFAB00"/>
+      <stop offset="1" stop-color="#36B37E"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="url(#bg)"/>
+  <path d="M33 75c0-21 14-37 34-37 12 0 22 6 28 16" fill="none" stroke="url(#blue)" stroke-linecap="round" stroke-width="13"/>
+  <path d="M95 53c4 6 6 13 6 21 0 19-13 34-33 34-11 0-20-5-27-14" fill="none" stroke="url(#warm)" stroke-linecap="round" stroke-width="13"/>
+  <path d="m64 49 4.9 10.1L80 64l-11.1 4.9L64 80l-4.9-11.1L48 64l11.1-4.9L64 49Z" fill="#fff"/>
+  <circle cx="32" cy="42" r="7" fill="#36B37E"/>
+  <circle cx="96" cy="91" r="6" fill="#FFAB00"/>
+</svg>
