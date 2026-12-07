@@ -1,13 +1,26 @@
 (function () {
   window.dataLayer = window.dataLayer || [];
 
-  window.jirandoTrackConversion = function (conversionType, linkUrl = "") {
+  window.jirandoTrackConversion = function (conversionType, linkUrl = "", callback) {
+    let callbackCalled = false;
+    const finish = () => {
+      if (callbackCalled) return;
+      callbackCalled = true;
+      callback?.();
+    };
+    const fallbackTimer = callback ? window.setTimeout(finish, 2000) : null;
+
     window.dataLayer.push({
       event: "jirando_conversion",
       conversion_type: conversionType,
       language: document.documentElement.lang || "en",
       page_path: window.location.pathname,
-      link_url: linkUrl
+      link_url: linkUrl,
+      eventCallback: () => {
+        if (fallbackTimer) window.clearTimeout(fallbackTimer);
+        finish();
+      },
+      eventTimeout: 2000
     });
   };
 

@@ -74,8 +74,9 @@ document.addEventListener("DOMContentLoaded", () => {
         form
       );
 
-      window.jirandoTrackConversion?.("form_submit");
-      form.reset();
+      window.jirandoTrackConversion?.("form_submit", "", () => {
+        window.location.assign(`/forms/thanks/?lang=${pageLang}`);
+      });
       setStatus(text.success, "success");
     } catch (error) {
       console.error("EmailJS send error:", error);
