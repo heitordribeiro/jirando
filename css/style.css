@@ -446,6 +446,42 @@ section {
   box-shadow: var(--shadow);
 }
 
+.form-promo {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.form-promo h3,
+.form-promo p {
+  margin: 0;
+}
+
+.forms-back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--primary-strong);
+  font-weight: 700;
+}
+
+.forms-page .lang-switch a[aria-current="true"] img {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.forms-page .contact-meta h2 {
+  margin: 0 0 1.1rem;
+  font-size: 1.3rem;
+}
+
+.forms-note {
+  margin-top: 1.2rem !important;
+  font-size: 0.88rem;
+}
+
 .form-row {
   display: grid;
   gap: 0.8rem;

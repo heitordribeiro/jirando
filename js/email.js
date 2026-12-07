@@ -8,11 +8,10 @@ document.addEventListener("DOMContentLoaded", () => {
     return;
   }
 
-  // Detect language from URL
-  const pathName = window.location.pathname.toLowerCase();
-  const pageLang = pathName.includes("pt-br")
+  // Read the language selected by the dedicated /forms/ landing page.
+  const pageLang = document.documentElement.lang.toLowerCase().startsWith("pt")
     ? "pt"
-    : pathName.includes("es-es")
+    : document.documentElement.lang.toLowerCase().startsWith("es")
     ? "es"
     : "en";
 
@@ -75,6 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
         form
       );
 
+      window.jirandoTrackConversion?.("form_submit");
       form.reset();
       setStatus(text.success, "success");
     } catch (error) {

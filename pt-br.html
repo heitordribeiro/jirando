@@ -192,29 +192,10 @@
                 <h2 class="section-title">Contato</h2>
                 <p class="section-intro">Conte seu desafio e sugerimos o melhor próximo passo para seu ambiente Atlassian.</p>
                 <div class="contact-wrap">
-                    <div class="form-shell">
-                        <form id="contactForm" novalidate>
-                            <div class="form-row">
-                                <div>
-                                    <label for="name">Nome</label>
-                                    <input type="text" id="name" name="user_name" autocomplete="name" required>
-                                </div>
-                                <div>
-                                    <label for="email">Email</label>
-                                    <input type="email" id="email" name="user_email" autocomplete="email" required>
-                                </div>
-                                <div>
-                                    <label for="phone">Telefone</label>
-                                    <input type="tel" id="phone" name="user_phone" autocomplete="tel">
-                                </div>
-                                <div>
-                                    <label for="message">Mensagem</label>
-                                    <textarea id="message" name="message" required></textarea>
-                                </div>
-                            </div>
-                            <button class="btn btn-primary" type="submit">Enviar mensagem</button>
-                            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
-                        </form>
+                    <div class="form-shell form-promo">
+                        <h3>Conte seu desafio</h3>
+                        <p>Use nosso formulário de contato para falar com a equipe Jirando sobre sua necessidade Atlassian.</p>
+                        <a class="btn btn-primary" href="/forms/?lang=pt">Preencher formulário</a>
                     </div>
                     <aside class="contact-meta" aria-label="Detalhes para contato">
                         <p class="contact-item"><span class="contact-icon" aria-hidden="true">&#9742;</span><strong>Telefone:</strong> <a href="https://wa.me/5531998230664" target="_blank" rel="noopener noreferrer">+55 (31) 99823-0664</a></p>
@@ -234,9 +215,8 @@
 
     <div id="footer-placeholder"></div>
 
-    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
     <script src="js/main.js"></script>
-    <script src="js/email.js"></script>
+    <script src="js/conversions.js"></script>
 </body>
 
 </html>
